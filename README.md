@@ -1,24 +1,24 @@
 # Bagus Arya Dwipangga
 
-**Statistics & Data Visualization** — Statistics undergraduate @ Universitas Negeri Jakarta turning raw datasets into clear narratives through statistical computing, infographic design, and applied research.
+**Statistics & Data Visualization.** Statistics undergraduate @ Universitas Negeri Jakarta turning raw datasets into clear narratives through statistical computing, infographic design, and applied research.
 
 Based in South Jakarta, Indonesia · GPA 3.93/4.00 · Ex Business Analyst Intern @ PT Pegadaian · Bank Indonesia Scholarship Awardee 2026
 
 ## About Me
 
-- Bachelor of Statistics (S1) student at Universitas Negeri Jakarta (2023 – present, GPA 3.93/4.00)
-- **Ex Business Analyst Intern** at PT Pegadaian, Area Kebayoran Baru (Jul – Oct 2026) — produced monthly/daily area performance reports (OSL, NPL, LAR, BJDPL) and built/deployed 10+ internal dashboards and automation tools on Vercel
-- **Data Quality Intern** at Badan Pusat Statistik DKI Jakarta (Feb 2026) — matched 1,600+ SBR IDs via MatchaPro through structured validation
-- **Coordinator of Infographic Division** at Pojok Statistik UNJ × BPS DKI Jakarta (Aug 2025 – Aug 2026) — contributed to 100+ published data-driven infographics
-- **Student Team Member** at P2M Universitas Negeri Jakarta (Jan 2025 – present) — delivered statistical analysis and data visualization workshops for teachers
+- Bachelor of Statistics (S1) student at Universitas Negeri Jakarta (2023 - present, GPA 3.93/4.00)
+- **Ex Business Analyst Intern** at PT Pegadaian, Area Kebayoran Baru (Jul - Oct 2026): produced monthly/daily area performance reports (OSL, NPL, LAR, BJDPL) and built 10+ internal dashboards and automation tools on Vercel
+- **Data Quality Intern** at Badan Pusat Statistik DKI Jakarta (Feb 2026): matched 1,600+ SBR IDs via MatchaPro through structured validation
+- **Coordinator of Infographic Division** at Pojok Statistik UNJ × BPS DKI Jakarta (Aug 2025 - Aug 2026): contributed to 100+ published data-driven infographics
+- **Student Team Member** at P2M Universitas Negeri Jakarta (Jan 2025 - present): delivered statistical analysis and data visualization workshops for teachers
 - Open to discussions on data analysis, statistical research, and collaboration opportunities
 
 ## Awards & Certifications
 
-- **Bank Indonesia Scholarship Awardee 2026** — Program Pendidikan Kebanksentralan · UNJ
-- **Top 5 Finalist · Dashboard Analysis Competition** — Gelar Rasa 2026 ([Dashboard](https://gelarrasa.bagusad.web.id/))
-- **Certified Ethical AI Practitioner (CAIP)** — Asosiasi Artificial Intelligence Indonesia (Nov 2026)
-- **Semifinalist · Infographic Design Competition** — STAT EXPLORE 2024 · Universitas Syiah Kuala
+- **Bank Indonesia Scholarship Awardee 2026**, Program Pendidikan Kebanksentralan · UNJ
+- **Top 5 Finalist, Dashboard Analysis Competition**, Gelar Rasa 2026 ([Dashboard](https://gelarrasa.bagusad.web.id/))
+- **Certified Ethical AI Practitioner (CAIP)**, Asosiasi Artificial Intelligence Indonesia (Nov 2026)
+- **Semifinalist, Infographic Design Competition**, STAT EXPLORE 2024 · Universitas Syiah Kuala
 
 ## Tech Stack
 
@@ -53,21 +53,21 @@ Based in South Jakarta, Indonesia · GPA 3.93/4.00 · Ex Business Analyst Intern
 | Project | Description | Links |
 |---|---|---|
 | **Bagus's Lab** | Static web archive of statistics lecture notes with interactive simulations (Monte Carlo, data structures, decision trees, and mixed models) alongside R and Python examples | [Live](https://lab.bagusad.web.id/) · [Repo](https://github.com/BagusAryaD/lab-bagusad) |
-| **Indonesia Air Quality & Health Dashboard** | *Top 5 Finalist · Gelar Rasa 2026* — Seven-page interactive analytics dashboard examining PM2.5, ISPU, and meteorology across 27 AQMS stations and 27 referral hospitals in 21 provinces (667k+ hourly records) | [Live](https://gelarrasa.bagusad.web.id/) · [Repo](https://github.com/BagusAryaD/gelar-rasa-yang-bagus) |
-| **EasyStats** | Research-instrument testing web app — validity, reliability, linear regression, and normality tests with copy-ready LaTeX output | [Live](https://easystats.vercel.app/) · [Repo](https://github.com/BagusAryaD/easystats) |
-| **Customer Churn Prediction** | Logistic Regression vs Random Forest on IBM Telco churn data — Logistic Regression led (F1 0.616, recall 0.78) backed by multicollinearity analysis | [Report](https://bagus-dac-report.vercel.app/) · [Repo](https://github.com/BagusAryaD/Data-Analysis-Challenge-PESTA2026) |
-| **BBCA Stock Price Forecasting** | ARIMA time series forecasting of BBCA stock prices — selected ARIMA(0,1,2) via lowest AIC for 14-day-ahead forecasts with 95% confidence intervals | [Repo](https://github.com/BagusAryaD/TimeSeries-Final-Project-Bagus) |
-| **Titanic Survival Analysis** | Comparing Logistic Regression vs SVM (RBF kernel) — both at 81% accuracy, Logistic Regression led on recall and F1-score | [Repo](https://github.com/BagusAryaD/Titanic-Survival-Prediction) |
-| **Diabetes Risk Prediction** | Logistic regression on health records from 100,000 individuals — 95.96% accuracy (AUC 0.959), HbA1c as strongest predictor (OR 10.47) | [Repo](https://github.com/BagusAryaD/Analisis-Data-Kategorik-Final-Project) |
-| **BJDPL Regional Dashboard** | Interactive regional dashboard at Pegadaian — 100% in-browser CSV/XLSX upload, interactive filters, export to HTML/PDF | [Live](https://bjdpl-dashboardv3-5-1.vercel.app/) · [Repo](https://github.com/BagusAryaD/bjdpl-dashboardv3-5-1) |
-| **OSL, NPL & LAR Monitoring Dashboard** | Loan-quality monitoring at Pegadaian — multi-source uploads with 16+ KPI cards, trend charts, and per-outlet detail tables | [Live](https://osl-dashboard-pegadaian.vercel.app/) · [Repo](https://github.com/BagusAryaD/osl-dashboard-pegadaian) |
+| **Indonesia Air Quality & Health Dashboard** | *Top 5 Finalist, Gelar Rasa 2026.* Seven-page interactive analytics dashboard examining PM2.5, ISPU, and meteorology across 27 AQMS stations and 27 referral hospitals in 21 provinces (667k+ hourly records) | [Live](https://gelarrasa.bagusad.web.id/) · [Repo](https://github.com/BagusAryaD/gelar-rasa-yang-bagus) |
+| **EasyStats** | Research-instrument testing web app covering validity, reliability, linear regression, and normality tests with copy-ready LaTeX output | [Live](https://easystats.vercel.app/) · [Repo](https://github.com/BagusAryaD/easystats) |
+| **Customer Churn Prediction** | Logistic Regression vs Random Forest on IBM Telco churn data. Logistic Regression led with 0.616 F1 and 0.78 recall, backed by multicollinearity analysis | [Report](https://bagus-dac-report.vercel.app/) · [Repo](https://github.com/BagusAryaD/Data-Analysis-Challenge-PESTA2026) |
+| **BBCA Stock Price Forecasting** | ARIMA time series forecasting of BBCA stock prices. Selected ARIMA(0,1,2) via lowest AIC for 14-day-ahead forecasts with 95% confidence intervals | [Repo](https://github.com/BagusAryaD/TimeSeries-Final-Project-Bagus) |
+| **Titanic Survival Analysis** | Comparing Logistic Regression vs SVM (RBF kernel). Both reached 81% accuracy, with Logistic Regression leading on recall and F1-score | [Repo](https://github.com/BagusAryaD/Titanic-Survival-Prediction) |
+| **Diabetes Risk Prediction** | Logistic regression on health records from 100,000 individuals. Achieved 95.96% accuracy (AUC 0.959) with HbA1c as the strongest predictor (OR 10.47) | [Repo](https://github.com/BagusAryaD/Analisis-Data-Kategorik-Final-Project) |
+| **BJDPL Regional Dashboard** | Interactive regional dashboard at Pegadaian running 100% in the browser, with CSV/XLSX upload, interactive filters, and HTML/PDF export | [Live](https://bjdpl-dashboardv3-5-1.vercel.app/) · [Repo](https://github.com/BagusAryaD/bjdpl-dashboardv3-5-1) |
+| **OSL, NPL & LAR Monitoring Dashboard** | Loan-quality monitoring at Pegadaian supporting multi-source uploads with 16+ KPI cards, trend charts, and per-outlet detail tables | [Live](https://osl-dashboard-pegadaian.vercel.app/) · [Repo](https://github.com/BagusAryaD/osl-dashboard-pegadaian) |
 
 ## Publications
 
 Registered intellectual property · Direktorat Jenderal Kekayaan Intelektual (DJKI)
 
-1. **Buku Saku — Visualisasi Data Berbantuan Excel Add-ins Data Analysis** (`EC002025139381` · Sep 24, 2025) — [Document](https://drive.google.com/file/d/1d135Nd3_NEdkXAy8vLz3dARtBtcOYF8n/view)
-2. **Karya Rekaman Video — Pelatihan Visualisasi Data untuk Peningkatan Kompetensi Penulisan Artikel Ilmiah bagi Guru** (`EC002025139397` · Sep 24, 2025) — [Document](https://drive.google.com/file/d/1vx71NBGxDVq0Ljy-IWbmgwTyAcI__p7v/view)
+1. **Buku Saku: Visualisasi Data Berbantuan Excel Add-ins Data Analysis** (`EC002025139381` · Sep 24, 2025) · [Document](https://drive.google.com/file/d/1d135Nd3_NEdkXAy8vLz3dARtBtcOYF8n/view)
+2. **Karya Rekaman Video: Pelatihan Visualisasi Data untuk Peningkatan Kompetensi Penulisan Artikel Ilmiah bagi Guru** (`EC002025139397` · Sep 24, 2025) · [Document](https://drive.google.com/file/d/1vx71NBGxDVq0Ljy-IWbmgwTyAcI__p7v/view)
 
 ## Connect With Me
 
