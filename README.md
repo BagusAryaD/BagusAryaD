@@ -1,16 +1,24 @@
 # Bagus Arya Dwipangga
 
-**Statistics undergraduate @ Universitas Negeri Jakarta** with a strong interest in data analysis, statistical computing, and data visualization.
+**Statistics & Data Visualization** — Statistics undergraduate @ Universitas Negeri Jakarta turning raw datasets into clear narratives through statistical computing, infographic design, and applied research.
 
-Based in South Jakarta, Indonesia · GPA 3.93/4.00 · Bank Indonesia Scholarship Awardee 2026
+Based in South Jakarta, Indonesia · GPA 3.93/4.00 · Ex Business Analyst Intern @ PT Pegadaian · Bank Indonesia Scholarship Awardee 2026
 
 ## About Me
 
-- Bachelor of Statistics student at Universitas Negeri Jakarta (2023 – present)
-- Bank Indonesia Scholarship Awardee 2026
-- Data Quality Intern at Badan Pusat Statistik DKI Jakarta — matched 1,600+ SBR IDs through structured validation
-- Experienced in data-driven infographic projects, educational workshops, and dashboard development at Pegadaian
+- Bachelor of Statistics (S1) student at Universitas Negeri Jakarta (2023 – present, GPA 3.93/4.00)
+- **Ex Business Analyst Intern** at PT Pegadaian, Area Kebayoran Baru (Jul – Oct 2026) — produced monthly/daily area performance reports (OSL, NPL, LAR, BJDPL) and built/deployed 10+ internal dashboards and automation tools on Vercel
+- **Data Quality Intern** at Badan Pusat Statistik DKI Jakarta (Feb 2026) — matched 1,600+ SBR IDs via MatchaPro through structured validation
+- **Coordinator of Infographic Division** at Pojok Statistik UNJ × BPS DKI Jakarta (Aug 2025 – Aug 2026) — contributed to 100+ published data-driven infographics
+- **Student Team Member** at P2M Universitas Negeri Jakarta (Jan 2025 – present) — delivered statistical analysis and data visualization workshops for teachers
 - Open to discussions on data analysis, statistical research, and collaboration opportunities
+
+## Awards & Certifications
+
+- **Bank Indonesia Scholarship Awardee 2026** — Program Pendidikan Kebanksentralan · UNJ
+- **Top 5 Finalist · Dashboard Analysis Competition** — Gelar Rasa 2026 ([Dashboard](https://gelarrasa.bagusad.web.id/))
+- **Certified Ethical AI Practitioner (CAIP)** — Asosiasi Artificial Intelligence Indonesia (Nov 2026)
+- **Semifinalist · Infographic Design Competition** — STAT EXPLORE 2024 · Universitas Syiah Kuala
 
 ## Tech Stack
 
@@ -18,7 +26,9 @@ Based in South Jakarta, Indonesia · GPA 3.93/4.00 · Bank Indonesia Scholarship
 
 ![R](https://img.shields.io/badge/R-276DC3?style=flat&logo=r&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
 
 **Data & Analytics**
 
@@ -30,35 +40,40 @@ Based in South Jakarta, Indonesia · GPA 3.93/4.00 · Bank Indonesia Scholarship
 ![Excel](https://img.shields.io/badge/Excel-217346?style=flat&logo=microsoftexcel&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
 
-**Web (Vibe Code)**
+**Web & Deployment**
 
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white)
 
 ## Featured Projects
 
 | Project | Description | Links |
 |---|---|---|
+| **Bagus's Lab** | Static web archive of statistics lecture notes with interactive simulations (Monte Carlo, data structures, decision trees, and mixed models) alongside R and Python examples | [Live](https://lab.bagusad.web.id/) · [Repo](https://github.com/BagusAryaD/lab-bagusad) |
+| **Indonesia Air Quality & Health Dashboard** | *Top 5 Finalist · Gelar Rasa 2026* — Seven-page interactive analytics dashboard examining PM2.5, ISPU, and meteorology across 27 AQMS stations and 27 referral hospitals in 21 provinces (667k+ hourly records) | [Live](https://gelarrasa.bagusad.web.id/) · [Repo](https://github.com/BagusAryaD/gelar-rasa-yang-bagus) |
 | **EasyStats** | Research-instrument testing web app — validity, reliability, linear regression, and normality tests with copy-ready LaTeX output | [Live](https://easystats.vercel.app/) · [Repo](https://github.com/BagusAryaD/easystats) |
-| **Customer Churn Prediction** | IBM Telco churn classification for PESTA 2026 — Logistic Regression won (F1 0.616, recall 0.78) backed by multicollinearity analysis | [Report](https://bagus-dac-report.vercel.app/) · [Repo](https://github.com/BagusAryaD/Data-Analysis-Challenge-PESTA2026) |
-| **BBCA Stock Forecasting** | ARIMA forecasting of BBCA stock prices via the Box-Jenkins methodology | [Repo](https://github.com/BagusAryaD/TimeSeries-Final-Project-Bagus) |
-| **Diabetes Risk Prediction** | Logistic regression on health records from 100,000 individuals — 95.96% accuracy, HbA1c as strongest predictor (OR 10.47) | [Repo](https://github.com/BagusAryaD/Analisis-Data-Kategorik-Final-Project) |
-| **Titanic Survival Analysis** | Comparing Logistic Regression vs SVM (RBF kernel) — both at 81% accuracy, LogReg led on recall and F1-score | [Repo](https://github.com/BagusAryaD/Titanic-Survival-Prediction) |
-| **BJDPL Regional Dashboard** | Interactive regional data dashboard at Pegadaian — CSV/XLSX upload, interactive filters, export to HTML/PDF | [Live](https://bjdpl-dashboardv3-5-1.vercel.app/) |
-| **OSL, NPL & LAR Monitoring Dashboard** | Loan-quality monitoring at Pegadaian — 16+ KPI cards, trend charts, per-outlet detail tables | [Live](https://osl-dashboard-pegadaian.vercel.app/) |
+| **Customer Churn Prediction** | Logistic Regression vs Random Forest on IBM Telco churn data — Logistic Regression led (F1 0.616, recall 0.78) backed by multicollinearity analysis | [Report](https://bagus-dac-report.vercel.app/) · [Repo](https://github.com/BagusAryaD/Data-Analysis-Challenge-PESTA2026) |
+| **BBCA Stock Price Forecasting** | ARIMA time series forecasting of BBCA stock prices — selected ARIMA(0,1,2) via lowest AIC for 14-day-ahead forecasts with 95% confidence intervals | [Repo](https://github.com/BagusAryaD/TimeSeries-Final-Project-Bagus) |
+| **Titanic Survival Analysis** | Comparing Logistic Regression vs SVM (RBF kernel) — both at 81% accuracy, Logistic Regression led on recall and F1-score | [Repo](https://github.com/BagusAryaD/Titanic-Survival-Prediction) |
+| **Diabetes Risk Prediction** | Logistic regression on health records from 100,000 individuals — 95.96% accuracy (AUC 0.959), HbA1c as strongest predictor (OR 10.47) | [Repo](https://github.com/BagusAryaD/Analisis-Data-Kategorik-Final-Project) |
+| **BJDPL Regional Dashboard** | Interactive regional dashboard at Pegadaian — 100% in-browser CSV/XLSX upload, interactive filters, export to HTML/PDF | [Live](https://bjdpl-dashboardv3-5-1.vercel.app/) · [Repo](https://github.com/BagusAryaD/bjdpl-dashboardv3-5-1) |
+| **OSL, NPL & LAR Monitoring Dashboard** | Loan-quality monitoring at Pegadaian — multi-source uploads with 16+ KPI cards, trend charts, and per-outlet detail tables | [Live](https://osl-dashboard-pegadaian.vercel.app/) · [Repo](https://github.com/BagusAryaD/osl-dashboard-pegadaian) |
 
 ## Publications
 
 Registered intellectual property · Direktorat Jenderal Kekayaan Intelektual (DJKI)
 
-1. **Buku Saku — Visualisasi Data Berbantuan Excel Add-ins Data Analysis** (`EC002025139381`)
-2. **Karya Rekaman Video — Pelatihan Visualisasi Data untuk Peningkatan Kompetensi Penulisan Artikel Ilmiah bagi Guru** (`EC002025139397`)
+1. **Buku Saku — Visualisasi Data Berbantuan Excel Add-ins Data Analysis** (`EC002025139381` · Sep 24, 2025) — [Document](https://drive.google.com/file/d/1d135Nd3_NEdkXAy8vLz3dARtBtcOYF8n/view)
+2. **Karya Rekaman Video — Pelatihan Visualisasi Data untuk Peningkatan Kompetensi Penulisan Artikel Ilmiah bagi Guru** (`EC002025139397` · Sep 24, 2025) — [Document](https://drive.google.com/file/d/1vx71NBGxDVq0Ljy-IWbmgwTyAcI__p7v/view)
 
 ## Connect With Me
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-bagusad.web.id-047756?style=flat&logo=vercel&logoColor=white)](https://bagusad.web.id/)
+[![Bagus's Lab](https://img.shields.io/badge/Lab-lab.bagusad.web.id-1A5276?style=flat&logo=readthedocs&logoColor=white)](https://lab.bagusad.web.id/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-bagus--arya--dwipangga-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/bagus-arya-dwipangga)
 [![Instagram](https://img.shields.io/badge/Instagram-bgsarya1105-E4405F?style=flat&logo=instagram&logoColor=white)](https://www.instagram.com/bgsarya1105/)
 [![Email](https://img.shields.io/badge/Email-bagusaryadwipangga1105-D14836?style=flat&logo=gmail&logoColor=white)](mailto:bagusaryadwipangga1105@gmail.com)
-[![Download CV](https://img.shields.io/badge/CV-Google_Drive-4285F4?style=flat&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1DPPrpeqfbwIQj_6iG8tdcIyAZqi0kUCe/view?usp=drive_link)
+[![Download CV](https://img.shields.io/badge/CV-PDF_1_Page-18181B?style=flat&logo=adobeacrobatreader&logoColor=white)](https://bagusad.web.id/assets/CV_Bagus_Arya_Dwipangga.pdf)
