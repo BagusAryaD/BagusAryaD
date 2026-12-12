@@ -4,6 +4,12 @@
 
 Based in South Jakarta, Indonesia · GPA 3.93/4.00 · Ex Business Analyst Intern @ PT Pegadaian · Bank Indonesia Scholarship Awardee 2026
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-bagusad.web.id-047756?style=flat&logo=vercel&logoColor=white)](https://bagusad.web.id/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-bagus--arya--dwipangga-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/bagus-arya-dwipangga)
+[![Instagram](https://img.shields.io/badge/Instagram-bgsarya1105-E4405F?style=flat&logo=instagram&logoColor=white)](https://www.instagram.com/bgsarya1105/)
+[![Email](https://img.shields.io/badge/Email-bagusaryadwipangga1105-D14836?style=flat&logo=gmail&logoColor=white)](mailto:bagusaryadwipangga1105@gmail.com)
+[![Download CV](https://img.shields.io/badge/CV-PDF_1_Page-18181B?style=flat&logo=adobeacrobatreader&logoColor=white)](https://bagusad.web.id/assets/CV_Bagus_Arya_Dwipangga.pdf)
+
 ## About Me
 
 - Bachelor of Statistics (S1) student at Universitas Negeri Jakarta (2023 - present, GPA 3.93/4.00)
@@ -68,12 +74,3 @@ Registered intellectual property · Direktorat Jenderal Kekayaan Intelektual (DJ
 
 1. **Buku Saku: Visualisasi Data Berbantuan Excel Add-ins Data Analysis** (`EC002025139381` · Sep 24, 2025) · [Document](https://drive.google.com/file/d/1d135Nd3_NEdkXAy8vLz3dARtBtcOYF8n/view)
 2. **Karya Rekaman Video: Pelatihan Visualisasi Data untuk Peningkatan Kompetensi Penulisan Artikel Ilmiah bagi Guru** (`EC002025139397` · Sep 24, 2025) · [Document](https://drive.google.com/file/d/1vx71NBGxDVq0Ljy-IWbmgwTyAcI__p7v/view)
-
-## Connect With Me
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-bagusad.web.id-047756?style=flat&logo=vercel&logoColor=white)](https://bagusad.web.id/)
-[![Bagus's Lab](https://img.shields.io/badge/Lab-lab.bagusad.web.id-1A5276?style=flat&logo=readthedocs&logoColor=white)](https://lab.bagusad.web.id/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-bagus--arya--dwipangga-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/bagus-arya-dwipangga)
-[![Instagram](https://img.shields.io/badge/Instagram-bgsarya1105-E4405F?style=flat&logo=instagram&logoColor=white)](https://www.instagram.com/bgsarya1105/)
-[![Email](https://img.shields.io/badge/Email-bagusaryadwipangga1105-D14836?style=flat&logo=gmail&logoColor=white)](mailto:bagusaryadwipangga1105@gmail.com)
-[![Download CV](https://img.shields.io/badge/CV-PDF_1_Page-18181B?style=flat&logo=adobeacrobatreader&logoColor=white)](https://bagusad.web.id/assets/CV_Bagus_Arya_Dwipangga.pdf)
